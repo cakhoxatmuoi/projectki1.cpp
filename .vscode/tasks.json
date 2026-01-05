@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build COVID App",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${workspaceFolder}/*.cpp", 
+                "-o",
+                "${workspaceFolder}/covid_app.exe",
+                "-I", "D:/sdl2/SDL2-2.32.10/x86_64-w64-mingw32/include/SDL2",         // Path to your SDL2 include folder
+                "-L", "D:/sdl2/SDL2-2.32.10/x86_64-w64-mingw32/lib",             // Path to your SDL2 lib folder
+                "-lmingw32",
+                "-lSDL2main",
+                "-lSDL2",
+                "-lSDL2_image",
+                "-lSDL2_ttf"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

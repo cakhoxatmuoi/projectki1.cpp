@@ -1,0 +1,34 @@
+10,0,0 Lai Châu
+15,0,0 Điện Biên
+20,0,0 Lào Cai
+25,0,0 Sơn La
+30,0,0 Tuyên Quang
+35,0,0 Cao Bằng
+40,0,0 Thái Nguyên
+45,0,0 Lạng Sơn
+50,0,0 Bắc Ninh
+55,0,0 Quảng Ninh
+60,0,0 Phú Thọ
+65,0,0 Hà Nội
+70,0,0 Hải Phòng
+75,0,0 Hưng Yên
+80,0,0 Ninh Bình
+85,0,0 Thanh Hóa
+90,0,0 Nghệ An
+95,0,0 Hà Tĩnh
+100,0,0 Quảng Trị
+105,0,0 Huế
+110,0,0 Đà Nẵng
+115,0,0 Quảng Ngãi
+120,0,0 Gia Lai
+125,0,0 Đắk Lắk
+130,0,0 Khánh Hòa
+135,0,0 Lâm Đồng
+140,0,0 Đồng Nai
+145,0,0 Thành phố Hồ Chí Minh
+150,0,0 Tây Ninh
+155,0,0 Đồng Tháp
+160,0,0 Vĩnh Long
+165,0,0 An Giang
+170,0,0 Cần Thơ
+175,0,0 Cà Mau
